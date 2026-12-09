@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q01",
+    "query": "What does git status show?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-status.md",
+        "heading": "What Does `git status` Do?",
+        "answer_text": "If you have any changed files in your current directory that have not yet been committed\n- If changed files are staged or not"
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "query": "What does git status -s do?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-status.md",
+        "heading": "Common usages and options for `git status`",
+        "answer_text": "`git status -s`: Give output in short format"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "query": "How can I check which changes are staged before committing?",
+    "type": "conceptual",
+    "relevant_sections": [
+      {
+        "document": "git-status.md",
+        "heading": "What Does `git status` Do?",
+        "answer_text": "If changed files are staged or not"
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "query": "What does git clone do?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-clone.md",
+        "heading": "What Does `git clone` Do?",
+        "answer_text": "By cloning with Git, you get the entire repository – all files, all branches, and all commits."
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "query": "How do I get a copy of an existing repository onto my computer?",
+    "type": "conceptual",
+    "relevant_sections": [
+      {
+        "document": "git-clone.md",
+        "heading": "What Does `git clone` Do?",
+        "answer_text": "Once a repository already exists on a remote, like on GitHub, then you would clone that repository so you could interact with it locally."
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "query": "What does git clone --single-branch do?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-clone.md",
+        "heading": "Common usages and options for `git clone`",
+        "answer_text": "`git clone --single-branch`: Clone only a single branch"
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "query": "What does git add do?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-add.md",
+        "heading": "What Does Git Add Do?",
+        "answer_text": "`git add [filename]` selects that file, and moves it to the staging area, marking it for inclusion in the next commit."
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "query": "How can I stage selected pieces of a file?",
+    "type": "conceptual",
+    "relevant_sections": [
+      {
+        "document": "git-add.md",
+        "heading": "Common usages and options for `git add`",
+        "answer_text": "`git add -p`: Interactively stage hunks of changes"
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "query": "How do I use git commit -m to include a message?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-commit.md",
+        "heading": "Common usages and options for Git Commit",
+        "answer_text": "`git commit -m \"descriptive commit message\"`: This starts the commit process, and allows you to include the commit message at the same time."
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "query": "How can I change the most recent commit?",
+    "type": "conceptual",
+    "relevant_sections": [
+      {
+        "document": "git-commit.md",
+        "heading": "Updating Commits With Git Commit Amend",
+        "answer_text": "While `git commit --amend` does change history, it only changes the most recent commit on your current branch."
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "query": "How can I share my local commits with a remote repository?",
+    "type": "conceptual",
+    "relevant_sections": [
+      {
+        "document": "git-push.md",
+        "heading": "What Does `git push` Do?",
+        "answer_text": "`git push` updates the remote branch with local commits."
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "query": "What does git push -u origin do for a new branch?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-push.md",
+        "heading": "Common usages and options for `git push`",
+        "answer_text": "`git push -u origin [branch]`: Useful when pushing a new branch, this creates an upstream tracking branch with a lasting relationship to your local branch"
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "query": "How can I start tracking a new local project with Git?",
+    "type": "conceptual",
+    "relevant_sections": [
+      {
+        "document": "git-init.md",
+        "heading": "What Does `git init` Do?",
+        "answer_text": "`git init` is one way to start a new project with Git."
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "query": "What is the purpose of git init --bare?",
+    "type": "exact",
+    "relevant_sections": [
+      {
+        "document": "git-init.md",
+        "heading": "Common usages and options for `git init`",
+        "answer_text": "`git init --bare`: Create a new bare repository (a repository to be used as a remote repository only, that won't contain active development)"
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "query": "How can I list the remote repositories connected to my local project?",
+    "type": "conceptual",
+    "relevant_sections": [
+      {
+        "document": "git-remote.md",
+        "heading": "Common `git remote` commands",
+        "answer_text": "`git remote -v`: List the current remotes associated with the local repository"
+      }
+    ]
+  }
+]
