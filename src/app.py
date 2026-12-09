@@ -1,12 +1,15 @@
-import pandas as pd
-from src.benchmarker import benchmark_all, load_questions
-import html
-import re
+import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import html
+import re
+import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
 
+from src.benchmarker import benchmark_all, load_questions
 from src.chunking import load_corpus, chunk_corpus
 from src.indexer import BM25Index, DenseIndex, OpenAIEmbedder, tokenize
 
